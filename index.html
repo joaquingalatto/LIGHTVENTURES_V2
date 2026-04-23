@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Light Ventures</title>
+    <meta
+      name="description"
+      content="Founders helping founders bring light and innovation into the world."
+    />
+    <link rel="preload" href="assets/fonts/GeistMono-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="assets/fonts/GeistMono-Bold.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="site-header__line"></div>
+      <div class="site-header__inner shell">
+        <a class="brand" href="#hero" aria-label="Light Ventures home">
+          <img src="assets/light-ventures-logo.svg" alt="Light Ventures" />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-menu-toggle
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="menu-toggle__label">Menu</span>
+        </button>
+
+        <div class="site-nav-wrap" data-menu>
+          <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+            <a href="#why">Why</a>
+            <a href="#video">Video</a>
+             <a href="#mission">Mission</a>
+             <a href="#thesis">Thesis</a>
+             <a href="#lifecycle">Lifecycle</a>
+             <a href="#incubator">Incubator</a>
+           </nav>
+           <a class="header-cta button button--compact" href="#contact">Get Involved</a>
+         </div>
+      </div>
+      <div class="site-header__rule shell" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <div class="scroll-vector" data-scroll-vector aria-hidden="true">
+      <span class="scroll-vector__rail"></span>
+      <span class="scroll-vector__orbit"></span>
+      <span class="scroll-vector__chevron"></span>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="hero__plane hero__plane--top" aria-hidden="true"></div>
+        <div class="hero__plane hero__plane--corner" aria-hidden="true"></div>
+        <div class="hero__poster-mark hero__poster-mark--small" aria-hidden="true"></div>
+        <div class="hero__chevrons" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="hero__chevrons hero__chevrons--secondary" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="hero__frame shell">
+          <div class="hero__main">
+            <div class="hero__intro">
+              <p class="section-label reveal reveal--line">LIGHT VENTURES</p>
+              <h1 class="hero__headline hero__headline--poster">
+                <span class="hero__headline-line">Founders helping</span>
+                <span class="hero__headline-line">founders bring</span>
+                <span class="hero__headline-line">light and</span>
+                <span class="hero__headline-line hero__headline-line--graphic">
+                  <span class="hero__inline-mark" aria-hidden="true"></span>
+                  <span>innovation into</span>
+                </span>
+                <span class="hero__headline-line">the world.</span>
+              </h1>
+            </div>
+
+            <div class="hero__support reveal reveal--right vector-sector">
+              <p class="hero__lede">
+                Strategic guidance, trusted networks, and operator perspective for founders building
+                meaningful innovation.
+              </p>
+              <p class="hero__note">
+                Empathy, experience, and expertise across the business lifecycle.
+              </p>
+              <div class="hero__actions">
+                <a class="button" href="#contact">Get Involved</a>
+                <a class="button button--ghost" href="#thesis">Explore Thesis</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__details reveal reveal--left vector-sector vector-sector--right">
+            <div class="hero__rule-block">
+              <span>Operator empathy</span>
+              <span>Trusted networks</span>
+              <span>Lifecycle expertise</span>
+            </div>
+            <div class="hero__grid-note" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--about shell" id="why">
+        <div class="section__head reveal reveal--line">
+          <p class="section-label">Why</p>
+          <h2>Why founders / why investors.</h2>
+        </div>
+        <div class="about-points about-points--dual vector-sector vector-sector--center">
+          <article class="about-point about-point--feature reveal">
+            <span class="about-point__index">01</span>
+            <h3>Why Founders love us.</h3>
+            <ul class="editorial-list">
+              <li>Empathy, Experience, and Expertise as operators navigating all stages of the business lifecycle</li>
+              <li>We do the work, earn our seat at the table, and add value</li>
+            </ul>
+          </article>
+          <article class="about-point about-point--feature reveal reveal--right">
+            <span class="about-point__index">02</span>
+            <h3>Why investors love us.</h3>
+            <ul class="editorial-list">
+              <li>deep networks, built on trust, offering unique, high-demand investment opportunities</li>
+              <li>leveraging an SPV, deal-by-deal structure to give investors choice and match them with their interests, expertise, and passion</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--film" id="video">
+        <div class="shell film-shell vector-sector vector-sector--center">
+          <div class="film-copy">
+            <p class="section-label reveal reveal--line">In Motion</p>
+            <h2 class="reveal">See the vision in context.</h2>
+            <p class="reveal reveal--right">
+              A short introduction to Light Ventures, the founders we support, and the role
+              innovation can play in the world.
+            </p>
+            <p class="film-copy__caption reveal reveal--left">
+              A concise overview of how Light Ventures thinks about innovation, opportunity, and
+              long-term value.
+            </p>
+          </div>
+
+          <figure class="film-frame reveal">
+            <div class="film-frame__topline">
+              <span>In Motion</span>
+              <div class="film-frame__controls">
+                <button class="film-frame__toggle" type="button" data-video-toggle aria-pressed="false">
+                  Pause Film
+                </button>
+                <button class="film-frame__toggle film-frame__toggle--sound" type="button" data-video-sound aria-pressed="false">
+                  Sound Off
+                </button>
+              </div>
+            </div>
+            <div class="film-frame__viewport">
+              <div class="film-frame__ring film-frame__ring--a" aria-hidden="true"></div>
+              <div class="film-frame__ring film-frame__ring--b" aria-hidden="true"></div>
+              <video
+                class="film-frame__video"
+                src="assets/light-ventures-film.mp4"
+                muted
+                autoplay
+                loop
+                playsinline
+                preload="metadata"
+                data-video
+              ></video>
+              <button class="film-frame__play" type="button" data-video-toggle aria-label="Pause film">
+                <span></span>
+              </button>
+            </div>
+            <figcaption class="film-frame__caption">
+              A concise overview of how Light Ventures thinks about innovation, opportunity, and
+              long-term value.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section statement statement--mission" id="mission" aria-labelledby="statement-heading" data-paint-section data-header-contrast="dark">
+        <div class="shell statement__inner">
+          <div class="statement__sticky">
+            <div class="statement__bar" aria-hidden="true"></div>
+            <h2 class="statement__text" id="statement-heading" data-paint-text>
+              <span class="statement__line" data-paint-line>To illuminate the world,</span>
+              <span class="statement__line statement__line--accent" data-paint-line>bringing hope, healing, and love</span>
+              <span class="statement__line" data-paint-line>through innovation.</span>
+            </h2>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--thesis shell" id="thesis">
+        <div class="section__head section__head--center reveal reveal--line">
+          <h2>Our Thesis</h2>
+        </div>
+
+        <div class="thesis-layout-wrap vector-sector vector-sector--center">
+          <div class="thesis-layout">
+            <article class="thesis-panel thesis-panel--primary reveal">
+            <span class="thesis-panel__number">01</span>
+            <h3>Impact</h3>
+            <p>
+              We are looking for entrepreneurs and teams that want to have an impact, address a
+              large market or challenge, and build a business that can scale.
+            </p>
+            </article>
+
+            <article class="thesis-panel reveal reveal--right">
+            <span class="thesis-panel__number">02</span>
+            <h3>Founder Fit</h3>
+            <p>
+              We are founders who recognize founders that have specific passion, experience, or
+              expertise to go to the ends of the earth to see a vision through to fruition.
+            </p>
+            </article>
+
+            <article class="thesis-panel thesis-panel--secondary reveal reveal--left">
+            <span class="thesis-panel__number">03</span>
+            <h3>Technicalities</h3>
+            <p>
+              Business model, market fit / timing, execution frameworks, organizational design, and
+              discipline matter. We align, leverage these concepts, and achieve success together.
+            </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--lifecycle" id="lifecycle">
+        <div class="shell lifecycle-editorial">
+          <div class="lifecycle-editorial__copy reveal reveal--line">
+            <p class="section-label">Lifecycle</p>
+            <div class="lifecycle-editorial__heading-wrap">
+              <div class="lifecycle-editorial__orbits" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <h2>Where in the lifecycle we participate</h2>
+            </div>
+            <p class="lifecycle-editorial__intro">
+              We emphasize investments in earlier stages, but participate in all stages of the
+              company lifecycle. We have personally navigated all stages of the start-to-exit
+              journey, and believe that our participation throughout the continuum adds valuable
+              perspective to our portfolio companies - from what to prepare for ahead, or what to
+              adopt faster as you scale.
+            </p>
+          </div>
+
+          <div class="lifecycle-editorial__field reveal reveal--right" aria-label="Lifecycle participation graphic">
+            <div class="lifecycle-editorial__curves" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <article class="lifecycle-node lifecycle-node--early reveal">
+              <span class="lifecycle-node__dot" aria-hidden="true"></span>
+              <p class="lifecycle-node__label">
+                <span class="lifecycle-node__chevron" aria-hidden="true"></span>
+                Early Stage
+              </p>
+            </article>
+
+            <article class="lifecycle-node lifecycle-node--growth reveal reveal--left">
+              <span class="lifecycle-node__dot" aria-hidden="true"></span>
+              <p class="lifecycle-node__label">
+                <span class="lifecycle-node__chevron" aria-hidden="true"></span>
+                Growth Stage
+              </p>
+            </article>
+
+            <article class="lifecycle-node lifecycle-node--late reveal">
+              <span class="lifecycle-node__dot" aria-hidden="true"></span>
+              <p class="lifecycle-node__label">
+                <span class="lifecycle-node__chevron" aria-hidden="true"></span>
+                Late Stage
+              </p>
+            </article>
+
+            <article class="lifecycle-node lifecycle-node--exit reveal reveal--right">
+              <span class="lifecycle-node__dot" aria-hidden="true"></span>
+              <p class="lifecycle-node__label">
+                <span class="lifecycle-node__chevron" aria-hidden="true"></span>
+                Exit / Liquidity
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--why section--advantage" id="advantage" data-header-contrast="dark">
+        <div class="shell why-layout why-layout--statement vector-sector vector-sector--center">
+          <div class="why-layout__intro advantage-copy">
+            <h2 class="advantage-heading reveal reveal--line">Our Advantage</h2>
+            <p class="advantage-statement reveal">
+              Collectively, we have launched multiple venture funds, yielded multiple unicorns,
+              founded angel networks, raised 100's of millions of $'s, and built and sold multiple
+              companies in multiple industries over the course of three decades.
+            </p>
+            <p class="reveal reveal--right">
+              Let's work together to leverage our network, healthcare and technology industry
+              expertise, and entrepreneurial / operational experience to win together.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--incubator shell" id="incubator">
+        <div class="section__head reveal reveal--line">
+          <p class="section-label">Incubator</p>
+          <h2>We don't just fund the future. We build it.</h2>
+          <p>When the companies and ideas we want to back don't exist, we help build them.</p>
+        </div>
+
+        <div class="incubator-grid vector-sector vector-sector--center">
+          <article class="incubator-block reveal">
+            <span class="incubator-block__index">01</span>
+            <p>
+              Our incubator model is built on a simple conviction: the earliest stage is where the
+              most value is created, and where experienced operators can make the greatest
+              difference. We co-develop ideas, help recruit founding teams, and work alongside
+              entrepreneurs through the messy, non-linear process of finding product-market fit.
+            </p>
+          </article>
+          <article class="incubator-block reveal reveal--right">
+            <span class="incubator-block__index">02</span>
+            <p>
+              We engage the entrepreneurial ecosystem at its source, partnering with leading
+              universities to identify exceptional founders early - before they have a pitch deck,
+              and sometimes before they have a company. We mentor promising teams, stress-test
+              ideas, and provide hands-on support in the moments that matter most: product
+              definition, early hiring, go-to-market strategy, and the critical first customer
+              relationships.
+            </p>
+          </article>
+          <article class="incubator-block reveal reveal--left">
+            <span class="incubator-block__index">03</span>
+            <p>
+              Throughout the process we leverage deep intellectual property expertise from tested
+              practitioners on our team to validate, build, and protect business moats to maximize
+              company advantages and enterprise value.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--portfolio shell" id="portfolio" data-portfolio>
+        <div class="section__head section__head--portfolio reveal reveal--line">
+          <p class="section-label">Portfolio</p>
+          <div class="portfolio-intro">
+            <h2>Our Portfolio</h2>
+            <p>
+              We back companies across a focused set of categories where light-enabled innovation,
+              technical depth, and real-world utility can create meaningful long-term value.
+            </p>
+            <p class="portfolio-intro__subline">Explore our portfolio by category.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-browser reveal" data-portfolio-browser>
+          <div class="portfolio-browser__rows" role="group" aria-label="Portfolio categories">
+            <article class="portfolio-row portfolio-row--ai" data-portfolio-row data-portfolio-key="ai">
+              <button
+                class="portfolio-row__trigger"
+                id="portfolio-trigger-ai"
+                type="button"
+                aria-expanded="false"
+                aria-controls="portfolio-panel-ai"
+                data-portfolio-trigger
+              >
+                <span class="portfolio-row__chip">AI</span>
+                <span class="portfolio-row__copy">
+                  <span class="portfolio-row__title">AI</span>
+                  <span class="portfolio-row__descriptor">Applied intelligence, imaging, and decision systems</span>
+                </span>
+                <span class="portfolio-row__indicator" aria-hidden="true"></span>
+              </button>
+            </article>
+
+            <article class="portfolio-row portfolio-row--healthcare" data-portfolio-row data-portfolio-key="healthcare">
+              <button
+                class="portfolio-row__trigger"
+                id="portfolio-trigger-healthcare"
+                type="button"
+                aria-expanded="false"
+                aria-controls="portfolio-panel-healthcare"
+                data-portfolio-trigger
+              >
+                <span class="portfolio-row__chip">Healthcare</span>
+                <span class="portfolio-row__copy">
+                  <span class="portfolio-row__title">Healthcare</span>
+                  <span class="portfolio-row__descriptor">Diagnostics, care delivery, and clinical platforms</span>
+                </span>
+                <span class="portfolio-row__indicator" aria-hidden="true"></span>
+              </button>
+            </article>
+
+            <article class="portfolio-row portfolio-row--life-science" data-portfolio-row data-portfolio-key="life-science">
+              <button
+                class="portfolio-row__trigger"
+                id="portfolio-trigger-life-science"
+                type="button"
+                aria-expanded="false"
+                aria-controls="portfolio-panel-life-science"
+                data-portfolio-trigger
+              >
+                <span class="portfolio-row__chip">Life Science</span>
+                <span class="portfolio-row__copy">
+                  <span class="portfolio-row__title">Life Science</span>
+                  <span class="portfolio-row__descriptor">Therapeutics, research tools, and platform science</span>
+                </span>
+                <span class="portfolio-row__indicator" aria-hidden="true"></span>
+              </button>
+            </article>
+
+            <article class="portfolio-row portfolio-row--technology" data-portfolio-row data-portfolio-key="technology">
+              <button
+                class="portfolio-row__trigger"
+                id="portfolio-trigger-technology"
+                type="button"
+                aria-expanded="false"
+                aria-controls="portfolio-panel-technology"
+                data-portfolio-trigger
+              >
+                <span class="portfolio-row__chip">Technology</span>
+                <span class="portfolio-row__copy">
+                  <span class="portfolio-row__title">Technology</span>
+                  <span class="portfolio-row__descriptor">Infrastructure, platforms, and enabling systems</span>
+                </span>
+                <span class="portfolio-row__indicator" aria-hidden="true"></span>
+              </button>
+            </article>
+          </div>
+
+          <div class="portfolio-display" data-portfolio-display>
+            <div class="portfolio-display__empty" data-portfolio-empty aria-hidden="false">
+              <p class="portfolio-display__empty-label">Portfolio frame</p>
+              <p class="portfolio-display__empty-copy">
+                Hover or tap a category to reveal the confirmed companies inside that lane.
+              </p>
+            </div>
+
+            <section
+              class="portfolio-display__panel portfolio-display__panel--ai"
+              id="portfolio-panel-ai"
+              data-portfolio-panel
+              data-portfolio-key="ai"
+              role="region"
+              aria-labelledby="portfolio-trigger-ai"
+              aria-hidden="true"
+            >
+              <div class="portfolio-display__meta">
+                <span class="portfolio-display__chip">AI</span>
+                <p class="portfolio-display__descriptor">Applied intelligence, imaging, and decision systems</p>
+                <p class="portfolio-display__note" data-portfolio-note>Verified company and logo assets will populate here.</p>
+              </div>
+              <div class="portfolio-cards" data-portfolio-cards aria-label="AI portfolio companies"></div>
+            </section>
+
+            <section
+              class="portfolio-display__panel portfolio-display__panel--healthcare"
+              id="portfolio-panel-healthcare"
+              data-portfolio-panel
+              data-portfolio-key="healthcare"
+              role="region"
+              aria-labelledby="portfolio-trigger-healthcare"
+              aria-hidden="true"
+            >
+              <div class="portfolio-display__meta">
+                <span class="portfolio-display__chip">Healthcare</span>
+                <p class="portfolio-display__descriptor">Diagnostics, care delivery, and clinical platforms</p>
+                <p class="portfolio-display__note" data-portfolio-note>Verified company and logo assets will populate here.</p>
+              </div>
+              <div class="portfolio-cards" data-portfolio-cards aria-label="Healthcare portfolio companies"></div>
+            </section>
+
+            <section
+              class="portfolio-display__panel portfolio-display__panel--life-science"
+              id="portfolio-panel-life-science"
+              data-portfolio-panel
+              data-portfolio-key="life-science"
+              role="region"
+              aria-labelledby="portfolio-trigger-life-science"
+              aria-hidden="true"
+            >
+              <div class="portfolio-display__meta">
+                <span class="portfolio-display__chip">Life Science</span>
+                <p class="portfolio-display__descriptor">Therapeutics, research tools, and platform science</p>
+                <p class="portfolio-display__note" data-portfolio-note>Verified company and logo assets will populate here.</p>
+              </div>
+              <div class="portfolio-cards" data-portfolio-cards aria-label="Life Science portfolio companies"></div>
+            </section>
+
+            <section
+              class="portfolio-display__panel portfolio-display__panel--technology"
+              id="portfolio-panel-technology"
+              data-portfolio-panel
+              data-portfolio-key="technology"
+              role="region"
+              aria-labelledby="portfolio-trigger-technology"
+              aria-hidden="true"
+            >
+              <div class="portfolio-display__meta">
+                <span class="portfolio-display__chip">Technology</span>
+                <p class="portfolio-display__descriptor">Infrastructure, platforms, and enabling systems</p>
+                <p class="portfolio-display__note" data-portfolio-note>Verified company and logo assets will populate here.</p>
+              </div>
+              <div class="portfolio-cards" data-portfolio-cards aria-label="Technology portfolio companies"></div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--team shell" id="team" data-team>
+        <div class="section__head section__head--team reveal reveal--line">
+          <p class="section-label">Team</p>
+          <div class="team-intro">
+            <h2>People behind the perspective.</h2>
+            <p>
+              Light Ventures is shaped by people with operator experience, strategic
+              perspective, and a long-term view of how meaningful innovation becomes
+              durable value.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-groups">
+          <section class="team-group reveal" data-team-group="co-founders">
+            <div class="team-group__meta">
+              <p class="team-group__label">Co-Founders</p>
+            </div>
+            <div class="team-group__grid" data-team-grid></div>
+          </section>
+
+          <section class="team-group reveal" data-team-group="partners">
+            <div class="team-group__meta">
+              <p class="team-group__label">Partners</p>
+            </div>
+            <div class="team-group__grid" data-team-grid></div>
+          </section>
+
+          <section class="team-group reveal" data-team-group="advisors">
+            <div class="team-group__meta">
+              <p class="team-group__label">Advisors</p>
+            </div>
+            <div class="team-group__grid" data-team-grid></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section section--contact shell" id="contact">
+        <div class="contact-panel reveal vector-sector vector-sector--center">
+          <div class="contact-panel__copy">
+            <p class="section-label">Get Involved</p>
+            <h2>Building something meaningful?</h2>
+            <p>
+              Whether you are a founder, investor, or strategic partner, we are always interested in
+              connecting with people shaping meaningful innovation.
+            </p>
+            <p class="contact-panel__note">
+              We welcome conversations with people working on serious ideas, real technical
+              progress, and long-term value creation.
+            </p>
+          </div>
+
+          <div class="contact-panel__actions reveal reveal--right">
+            <a class="button button--dark" href="#footer">Start a Conversation</a>
+            <a class="button button--ghost-dark" href="https://lightventures.net/" target="_blank" rel="noreferrer">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="shell site-footer__inner">
+        <div class="site-footer__brand">
+          <img src="assets/light-ventures-logo.svg" alt="Light Ventures" />
+          <p>
+            Light Ventures backs founders building meaningful innovation through light-enabled
+            technologies.
+          </p>
+        </div>
+
+        <div class="site-footer__meta">
+          <nav class="site-footer__nav" aria-label="Footer navigation">
+            <a href="#why">Why</a>
+            <a href="#video">Video</a>
+            <a href="#mission">Mission</a>
+            <a href="#thesis">Thesis</a>
+            <a href="#lifecycle">Lifecycle</a>
+            <a href="#incubator">Incubator</a>
+            <a href="#contact">Get Involved</a>
+          </nav>
+          <p class="site-footer__contact">
+            <a href="https://lightventures.net/" target="_blank" rel="noreferrer">lightventures.net</a>
+          </p>
+          <p class="site-footer__copyright">Copyright 2026 Light Ventures</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="portfolio-data.js"></script>
+    <script src="team-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
